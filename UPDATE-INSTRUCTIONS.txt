@@ -1,0 +1,13 @@
+FRUZI ANDROID BRANDING UPDATE
+
+This package updates the Android app launcher icon to the supplied FruZi logo and applies the FruZi red/cream app theme.
+
+To update your existing GitHub repository:
+1. Extract this ZIP.
+2. Open the extracted android-app folder.
+3. Copy the android-app folder into your local fruzi-android repository, replacing the existing android-app folder. Do not delete the .github folder or its build-apk.yml workflow.
+4. Open GitHub Desktop, commit the changed files, then click Push origin.
+5. On GitHub, open Actions and wait for Build FruZi APK to finish successfully.
+6. Download the new FruZi-Android-APK artifact and install app-debug.apk.
+
+The current app uses your existing live FruZi website. This update changes the Android launcher icon and native app theme colours; it does not change the website's page design.
